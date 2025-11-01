@@ -1,0 +1,13 @@
+carrot:
+  image:
+    repository: myrepo/carrot
+    tag: "1.0"
+  service:
+    port: 8080
+
+beetroot:
+  image:
+    repository: myrepo/beetroot
+    tag: "1.0"
+  service:
+    port: 8090

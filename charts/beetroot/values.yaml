@@ -1,0 +1,5 @@
+image:
+  repository: myrepo/beetroot
+  tag: "1.0"
+service:
+  port: 8090
